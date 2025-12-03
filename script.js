@@ -12,7 +12,7 @@ buttons.forEach((item)=>{
         }else if(item.id=="backspace"){
 
             let string = display.innerText.toString();
-            display.innerText = substr(0, string.length-1);
+            display.innerText = string.slice(0, -1);
         }else if(display.innerText!==""&& item.id=="equal"){
 
             display.innerText = eval(display.innerText);
